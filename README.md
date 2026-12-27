@@ -7,6 +7,7 @@
 <p align="center">
   <img src="https://github-readme-quotes-bay.vercel.app/quote?quotesUrl=https://github.com/Rohan7511/Rohan7511/blob/main/quotes.json&theme=dark&animation=grow_out_in&layout=default&font=PixelifySans&quoteType=random&bgColor=black&fontColor=blue&borderColor=white" />
 </p>
+
 # Welcome to my digital world
 
 [![GitHub followers](https://img.shields.io/github/followers/Rohan7511?style=social)](https://github.com/Rohan7511)
