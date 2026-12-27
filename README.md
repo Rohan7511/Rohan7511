@@ -4,7 +4,7 @@
   </a>
 </p>
 
-![Quote](https://github-readme-quotes-bay.vercel.app/quote?quotesUrl=https://raw.githubusercontent.com/Rohan7511/Rohan7511/main/quotes.json&theme=dark&animation=grow_out_in&layout=default&font=default&quoteType=random&bgColor=black&fontColor=blue&borderColor=white)
+![Quote](https://github-readme-quotes-bay.vercel.app/quote?quotesUrl=https://raw.githubusercontent.com/Rohan7511/Rohan7511/main/quotes.json&theme=dark&animation=grow_out_in&layout=default&font=PixelifySans&quoteType=random&bgColor=black&fontColor=blue&borderColor=white)
 
 # Welcome to my digital world
 
