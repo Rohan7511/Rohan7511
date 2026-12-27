@@ -1,20 +1,28 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Kalam&size=48&duration=1&pause=1000&color=000000&background=3FB950&center=true&vCenter=true&repeat=false&width=700&height=120&lines=%F0%9F%91%8B+Hello+World%2C+I'm+Rohan!)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Kalam&size=48&duration=1&pause=1000&color=000000&background=3FB950&center=true&vCenter=true&repeat=false&width=700&height=120&lines=%F0%9F%91%8B+Hello+World%2C+I'm+Rohan!" alt="Hello World, I'm Rohan!" />
+  </a>
+</p>
 
-## Hey, I'm Rohan 👋
+![Quote](https://github-readme-quotes-bay.vercel.app/quote?quotesUrl=https://raw.githubusercontent.com/Rohan7511/Rohan7511/main/quotes.json&theme=dark&animation=grow_out_in&layout=default&font=default&quoteType=random&bgColor=black&fontColor=blue&borderColor=white)
 
 # Welcome to my digital world
-
-
 
 [![GitHub followers](https://img.shields.io/github/followers/Rohan7511?style=social)](https://github.com/Rohan7511)
 ![Profile views](https://komarev.com/ghpvc/?username=Rohan7511&label=Profile%20views&color=2ea44f)
 
 I'm a B.Tech Computer Science student exploring AI agents, LLMs, systems programming, and backend systems. I like learning by building and understanding how things fit together.
 
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rohan7511&show_icons=true&theme=default)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Rohan7511&theme=default)
+
 ## 💻 Technologies I Love
 
 - AI agents and large language models
-- Backend and distributed systems
+- Backend systems
 - Scientific computing and computational astronomy
 
 ![Languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rohan7511&theme=default)
@@ -23,17 +31,26 @@ I'm a B.Tech Computer Science student exploring AI agents, LLMs, systems program
 
 ![Python, C++, Rust and JavaScript](https://skillicons.dev/icons?i=python,cpp,rust,js)
 
-## Technologies I Use
+## Technologies & Tools
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## Who am I?
+## 🌌 Beyond the Code
 
-```python
-class Rohan:
-    studies = "B.Tech Computer Science"
-    interests = ["AI agents", "LLMs", "backend", "astronomy"]
-```    
+![NASA](https://img.shields.io/badge/NASA-0B3D91?style=flat-square&logo=nasa&logoColor=white)
+![Apple Music](https://img.shields.io/badge/Apple_Music-FA243C?style=flat-square&logo=applemusic&logoColor=white)
+![Formula 1](https://img.shields.io/badge/Formula_1-E10600?style=flat-square&logo=formula1&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Explorer](https://img.shields.io/badge/Explorer-2E8B57?style=flat-square&logo=googlemaps&logoColor=white)
+![Always Learning](https://img.shields.io/badge/Always_Learning-8A2BE2?style=flat-square)  
 
 ## 🚀 Technology & Projects
 
