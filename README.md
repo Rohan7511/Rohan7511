@@ -15,13 +15,8 @@
 
 I'm a B.Tech Computer Science student exploring AI agents, LLMs, systems programming, and backend systems. I like learning by building and understanding how things fit together.
 
-## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rohan7511&show_icons=true&theme=default)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Rohan7511&theme=default)
-
-## 💻 Technologies I Love
+## A Bit of What I Do
 
 - AI agents and large language models
 - Backend systems
